@@ -20,6 +20,7 @@ Create a github repo to keep track of feature introduction with version control 
 1. Create a local directory (on computer) named proving or proving-ground and change directory (cd) into it.
 1. Clone the proving-01-express repo.
 1. Create a server.js in the repo and type up the code exactly as shown on the sample.js or as shown below and save.
+
 `var http = require('http');`
 `var PORT=8080;`
 `function handleRequest(request, response){
@@ -30,6 +31,7 @@ Create a github repo to keep track of feature introduction with version control 
 `server.listen(PORT, function(){
     console.log("Server listening on: http://localhost:%s", PORT);
 });`
+
 1. Commit and push to repo.
 1. Create package.json with `npm init` in the repo.
 1. Start the express server with `node server.js`.
