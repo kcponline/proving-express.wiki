@@ -21,7 +21,7 @@ Create a github repo to keep track of feature introduction with version control 
 1. Clone the proving-01-express repo.
 1. Create a server.js in the repo type up the code exactly as shown on the sample.js and save.
 1. Commit and push to repo.
-1. Create package.json with npm init in the repo.
+1. Create package.json with `npm init` in the repo.
 1. Start the express server with `node server.js`.
 1. 
 1.         
