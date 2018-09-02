@@ -8,7 +8,9 @@ I. The prerequisites (things that won't be covered or shown):
 2. git bash for windows and terminal for mac
 3. github set up
 
-II. Abstract: This demo uses a minimal sample to show the anatomy of the express server codes and progressively or incrementally add complexity for multiple server, routing, request, and POST per each branch.  Although, the beginning part of this demo is mostly on creating github repo.
+II. Abstract: 
+
+This demo uses a minimal sample to show the anatomy of the express server codes and progressively or incrementally add complexity for multiple server, routing, request, and POST per each branch.  Although, the beginning part of this demo is mostly on creating github repo.
 
 III. Demonstration:
 
