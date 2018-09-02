@@ -2,7 +2,7 @@ Welcome to the proving-express wiki!
 
 The purpose of this repo is to demonstrate that with little knowledge of nodejs and javascript, a person can still use express server and dive right into the world of open source development.
 
-I. The prerequisites (things that won't be covered or shown):
+I. Prerequisites (things that won't be covered or shown):
 
 1. nodejs installed: https://nodejs.org/en/
 2. git bash for windows and terminal for mac
@@ -38,5 +38,13 @@ Create a github repo to keep track of feature introduction with version control 
 1. Commit and push to repo.
 1. Create package.json with `npm init` in the repo.
 1. Start the express server with `node server.js`.
-1. 
-1.         
+1. End the express server with `ctrl c`.
+
+IV. Summary
+
+1. The anatomy of a minimal express server consists of the following main sets of codes:
+1. require/import the HTTP module for creating the server.
+1. define a port for the single instance of server to run on.
+1. define a function which handles requests and sends response.
+1. create by defining a server with HTTP module, its createServer method to embed handleRequest function.
+1. start the server and console.log a string and PORT number to signify that a server is running.
