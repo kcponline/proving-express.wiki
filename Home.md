@@ -22,10 +22,13 @@ Create a github repo to keep track of feature introduction with version control 
 1. Create a server.js in the repo and type up the code exactly as shown on the sample.js or as shown below and save.
 
 `var http = require('http');`
+
 `var PORT=8080;`
+
 `function handleRequest(request, response){
     response.end('It Works!! Path Hit: ' + request.url);
 }`
+
 `var server = http.createServer(handleRequest);`
 
 `server.listen(PORT, function(){
