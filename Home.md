@@ -17,4 +17,9 @@ III. Demonstration:
 * Create a repo named proving-01-express on github.
 * Create a local directory (on computer) named proving or proving-ground and change directory (cd) into it.
 * Clone the proving-01-express repo.
+* Create a server.js in the repo type up the code exactly as shown on the sample.js and save.
+* Commit and push to repo.
+* Create package.json with npm init in the repo.
+* Start the express server with `node server.js`.
+* 
         
