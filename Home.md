@@ -12,14 +12,14 @@ II. Abstract: This demo uses a minimal sample to show the anatomy of the express
 
 III. Demonstration:
 
-1. Create a github repo to keep track of feature introduction with version control and ability to share the work in progress for feedback with peers or mentors.
+Create a github repo to keep track of feature introduction with version control and ability to share the work in progress for feedback with peers or mentors.
 
-* Create a repo named proving-01-express on github.
-* Create a local directory (on computer) named proving or proving-ground and change directory (cd) into it.
-* Clone the proving-01-express repo.
-* Create a server.js in the repo type up the code exactly as shown on the sample.js and save.
-* Commit and push to repo.
-* Create package.json with npm init in the repo.
-* Start the express server with `node server.js`.
-* 
-        
+1. Create a repo named proving-01-express on github.
+1. Create a local directory (on computer) named proving or proving-ground and change directory (cd) into it.
+1. Clone the proving-01-express repo.
+1. Create a server.js in the repo type up the code exactly as shown on the sample.js and save.
+1. Commit and push to repo.
+1. Create package.json with npm init in the repo.
+1. Start the express server with `node server.js`.
+1. 
+1.         
